@@ -456,31 +456,36 @@
             <ItemSentence>
               <Sentence>摘要欄は、譲与（又は売払）を受けようとする土地が、無償で貸し付を受けてゐる土地の一部であるときに限り、左の事項を記載すること</Sentence>
             </ItemSentence>
-            <List>
-              <ListSentence>
-                <Sentence>１、無償で貸付を受けている土地の全地積</Sentence>
-              </ListSentence>
-            </List>
-            <List>
-              <ListSentence>
-                <Sentence>２、右のうちで</Sentence>
-              </ListSentence>
-              <Sublist1>
-                <Sublist1Sentence>
-                  <Sentence>（一）　その申請の外に他の種類の申請（例へば、その申請が譲与の申請であるときは時価の半額売払の申請を、時価の半額売払の申請をしたときは譲与の申請）をした部分があるときは、その旨並びにその数量</Sentence>
-                </Sublist1Sentence>
-              </Sublist1>
-              <Sublist1>
-                <Sublist1Sentence>
-                  <Sentence>（二）　時価売払を申請しようとするか若しくは申請した部分があるときは、その旨並びにその数量</Sentence>
-                </Sublist1Sentence>
-              </Sublist1>
-              <Sublist1>
-                <Sublist1Sentence>
-                  <Sentence>（三）　譲与、時価の半額又は時価による売払の申請をなさない部分（国に返還する部分）があるときは、その旨並びにその数量</Sentence>
-                </Sublist1Sentence>
-              </Sublist1>
-            </List>
+            <Subitem1 Num="1">
+              <Subitem1Title>１、</Subitem1Title>
+              <Subitem1Sentence>
+                <Sentence>無償で貸付を受けている土地の全地積</Sentence>
+              </Subitem1Sentence>
+            </Subitem1>
+            <Subitem1 Num="2">
+              <Subitem1Title>２、</Subitem1Title>
+              <Subitem1Sentence>
+                <Sentence>右のうちで</Sentence>
+              </Subitem1Sentence>
+              <Subitem2 Num="1">
+                <Subitem2Title>（一）</Subitem2Title>
+                <Subitem2Sentence>
+                  <Sentence>その申請の外に他の種類の申請（例へば、その申請が譲与の申請であるときは時価の半額売払の申請を、時価の半額売払の申請をしたときは譲与の申請）をした部分があるときは、その旨並びにその数量</Sentence>
+                </Subitem2Sentence>
+              </Subitem2>
+              <Subitem2 Num="2">
+                <Subitem2Title>（二）</Subitem2Title>
+                <Subitem2Sentence>
+                  <Sentence>時価売払を申請しようとするか若しくは申請した部分があるときは、その旨並びにその数量</Sentence>
+                </Subitem2Sentence>
+              </Subitem2>
+              <Subitem2 Num="3">
+                <Subitem2Title>（三）</Subitem2Title>
+                <Subitem2Sentence>
+                  <Sentence>譲与、時価の半額又は時価による売払の申請をなさない部分（国に返還する部分）があるときは、その旨並びにその数量</Sentence>
+                </Subitem2Sentence>
+              </Subitem2>
+            </Subitem1>
           </Item>
           <Item Num="4">
             <ItemTitle>四</ItemTitle>
@@ -493,51 +498,60 @@
             <ItemSentence>
               <Sentence>位置図は</Sentence>
             </ItemSentence>
-            <List>
-              <ListSentence>
-                <Sentence>１、各隣接地をも表示し、申請地は緑に、道路は朱に、河川、水路は青に彩色すること</Sentence>
-              </ListSentence>
-            </List>
-            <List>
-              <ListSentence>
-                <Sentence>２、申請地には、建物の形状、配置及び建面積を記載すると共に、譲与（又は売払）を受けようとする土地の内訳（申請書五参照）別に、その区域界を鎖線で表示し、且つ、その区域内に、各内訳の符号（申請書五に付した符号と同一のもの）を記載すること。</Sentence>
-              </ListSentence>
-            </List>
-            <List>
-              <ListSentence>
-                <Sentence>３、隣接地には地番、地目（現況が土地台帳の地目と異るときは、その現況共）及び所有者を記載すること。</Sentence>
-              </ListSentence>
-            </List>
-            <List>
-              <ListSentence>
-                <Sentence>４、譲与申請書が</Sentence>
-              </ListSentence>
-              <Sublist1>
-                <Sublist1Sentence>
-                  <Sentence>（Ａ）社寺上地</Sentence>
-                </Sublist1Sentence>
-              </Sublist1>
-              <Sublist1>
-                <Sublist1Sentence>
-                  <Sentence>（Ｂ）地租改正</Sentence>
-                </Sublist1Sentence>
-              </Sublist1>
-              <Sublist1>
-                <Sublist1Sentence>
-                  <Sentence>（Ｃ）寄附</Sentence>
-                </Sublist1Sentence>
-              </Sublist1>
-              <Sublist1>
-                <Sublist1Sentence>
-                  <Sentence>（Ｄ）購入</Sentence>
-                </Sublist1Sentence>
-              </Sublist1>
-              <Sublist1>
-                <Sublist1Sentence>
-                  <Sentence>（Ｅ）右各号の代地</Sentence>
-                </Sublist1Sentence>
-              </Sublist1>
-            </List>
+            <Subitem1 Num="1">
+              <Subitem1Title>１、</Subitem1Title>
+              <Subitem1Sentence>
+                <Sentence>各隣接地をも表示し、申請地は緑に、道路は朱に、河川、水路は青に彩色すること</Sentence>
+              </Subitem1Sentence>
+            </Subitem1>
+            <Subitem1 Num="2">
+              <Subitem1Title>２、</Subitem1Title>
+              <Subitem1Sentence>
+                <Sentence>申請地には、建物の形状、配置及び建面積を記載すると共に、譲与（又は売払）を受けようとする土地の内訳（申請書五参照）別に、その区域界を鎖線で表示し、且つ、その区域内に、各内訳の符号（申請書五に付した符号と同一のもの）を記載すること。</Sentence>
+              </Subitem1Sentence>
+            </Subitem1>
+            <Subitem1 Num="3">
+              <Subitem1Title>３、</Subitem1Title>
+              <Subitem1Sentence>
+                <Sentence>隣接地には地番、地目（現況が土地台帳の地目と異るときは、その現況共）及び所有者を記載すること。</Sentence>
+              </Subitem1Sentence>
+            </Subitem1>
+            <Subitem1 Num="4">
+              <Subitem1Title>４、</Subitem1Title>
+              <Subitem1Sentence>
+                <Sentence>譲与申請書が</Sentence>
+              </Subitem1Sentence>
+              <Subitem2 Num="1">
+                <Subitem2Title>（Ａ）</Subitem2Title>
+                <Subitem2Sentence>
+                  <Sentence>社寺上地</Sentence>
+                </Subitem2Sentence>
+              </Subitem2>
+              <Subitem2 Num="2">
+                <Subitem2Title>（Ｂ）</Subitem2Title>
+                <Subitem2Sentence>
+                  <Sentence>地租改正</Sentence>
+                </Subitem2Sentence>
+              </Subitem2>
+              <Subitem2 Num="3">
+                <Subitem2Title>（Ｃ）</Subitem2Title>
+                <Subitem2Sentence>
+                  <Sentence>寄附</Sentence>
+                </Subitem2Sentence>
+              </Subitem2>
+              <Subitem2 Num="4">
+                <Subitem2Title>（Ｄ）</Subitem2Title>
+                <Subitem2Sentence>
+                  <Sentence>購入</Sentence>
+                </Subitem2Sentence>
+              </Subitem2>
+              <Subitem2 Num="5">
+                <Subitem2Title>（Ｅ）</Subitem2Title>
+                <Subitem2Sentence>
+                  <Sentence>右各号の代地</Sentence>
+                </Subitem2Sentence>
+              </Subitem2>
+            </Subitem1>
             <List>
               <ListSentence>
                 <Sentence>の二以上の原因によつて、国有となつたものであるときは、その国有となつた原因別の区域界を、朱線で表示し、且つ、その区域内に国有となつた原因を、右各号の符号（国有となつた原因が、社寺上地なるときはＡ、寄附なるときはＣ等）で朱書すること</Sentence>
