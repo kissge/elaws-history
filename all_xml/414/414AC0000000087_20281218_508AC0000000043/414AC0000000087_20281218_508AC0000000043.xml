@@ -1112,7 +1112,7 @@
               <Item Num="3">
                 <ItemTitle>三</ItemTitle>
                 <ItemSentence>
-                  <Sentence Num="1" WritingMode="vertical">法人である場合においては、その役員（業務を執行する社員、取締役、執行役又はこれらに準ずる者をいう。以下この節及び次節において同じ。）の氏名</Sentence>
+                  <Sentence Num="1" WritingMode="vertical">法人である場合においては、その役員（業務を執行する社員、取締役、執行役又はこれらに準ずる者（第六十一条第一項第三号において「社員等」という。）をいう。以下この節及び次節において同じ。）の氏名</Sentence>
                 </ItemSentence>
               </Item>
               <Item Num="4">
@@ -1704,7 +1704,18 @@
               <Item Num="3">
                 <ItemTitle>三</ItemTitle>
                 <ItemSentence>
-                  <Sentence Num="1" WritingMode="vertical">法人である場合においては、その役員（業務を執行する社員、取締役、執行役又はこれらに準ずる者をいい、相談役、顧問その他いかなる名称を有する者であるかを問わず、法人に対し業務を執行する社員、取締役、執行役又はこれらに準ずる者と同等以上の支配力を有するものと認められる者を含む。以下この章において同じ。）の氏名及び住所並びに政令で定める使用人があるときは、その者の氏名及び住所</Sentence>
+                  <Column Num="1">
+                    <Sentence Num="1" WritingMode="vertical">法人である場合においては、その役員（社員等をいい、相談役、顧問その他いかなる名称を有する者であるかを問わず、法人等の実質的支配者に係る情報の把握等に関する法律（令和八年法律第</Sentence>
+                  </Column>
+                  <Column Num="2">
+                    <Sentence Num="1" WritingMode="vertical"/>
+                  </Column>
+                  <Column Num="3">
+                    <Sentence Num="1" WritingMode="vertical"/>
+                  </Column>
+                  <Column Num="4">
+                    <Sentence Num="1" WritingMode="vertical">号）第八条第一項に規定する実質的支配者情報ファイルに同法第二条第三項に規定する実質的支配者として記録されている者（自然人であるものに限る。）その他社員等と同等以上の支配力を有するものと認められる者を含む。以下この章において同じ。）の氏名及び住所並びに政令で定める使用人があるときは、その者の氏名及び住所</Sentence>
+                  </Column>
                 </ItemSentence>
               </Item>
               <Item Num="4">
@@ -4984,6 +4995,41 @@
           <ParagraphNum/>
           <ParagraphSentence>
             <Sentence Num="1" WritingMode="vertical">政府は、この法律の施行後五年を経過した場合において、この法律による改正後の規定の施行の状況について検討を加え、必要があると認めるときは、その結果に基づいて必要な措置を講ずるものとする。</Sentence>
+          </ParagraphSentence>
+        </Paragraph>
+      </Article>
+    </SupplProvision>
+    <SupplProvision AmendLawNum="令和八年一二月一八日法律第九八号" Extract="true">
+      <SupplProvisionLabel>附　則</SupplProvisionLabel>
+      <Article Num="1">
+        <ArticleCaption>（施行期日）</ArticleCaption>
+        <ArticleTitle>第一条</ArticleTitle>
+        <Paragraph Num="1">
+          <ParagraphNum/>
+          <ParagraphSentence>
+            <Sentence Function="main" Num="1" WritingMode="vertical">この法律は、法人等の実質的支配者に係る情報の把握等に関する法律（令和八年法律第　　　号）の施行の日から施行する。</Sentence>
+            <Sentence Function="proviso" Num="2" WritingMode="vertical">ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。</Sentence>
+          </ParagraphSentence>
+          <Item Num="1">
+            <ItemTitle>一</ItemTitle>
+            <ItemSentence>
+              <Column Num="1">
+                <Sentence Num="1" WritingMode="vertical">附則第三条の規定</Sentence>
+              </Column>
+              <Column Num="2">
+                <Sentence Num="1" WritingMode="vertical">公布の日</Sentence>
+              </Column>
+            </ItemSentence>
+          </Item>
+        </Paragraph>
+      </Article>
+      <Article Num="3">
+        <ArticleCaption>（政令への委任）</ArticleCaption>
+        <ArticleTitle>第三条</ArticleTitle>
+        <Paragraph Num="1">
+          <ParagraphNum/>
+          <ParagraphSentence>
+            <Sentence Num="1" WritingMode="vertical">前条に定めるもののほか、この法律の施行に関し必要な経過措置は、政令で定める。</Sentence>
           </ParagraphSentence>
         </Paragraph>
       </Article>

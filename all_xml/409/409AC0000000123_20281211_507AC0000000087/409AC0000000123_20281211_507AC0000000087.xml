@@ -5568,8 +5568,19 @@
               <Item Num="6">
                 <ItemTitle>六</ItemTitle>
                 <ItemSentence>
-                  <Sentence Function="main" Num="1" WritingMode="vertical">申請者（特定施設入居者生活介護に係る指定の申請者を除く。）が、第七十七条第一項又は第百十五条の三十五第六項の規定により指定（特定施設入居者生活介護に係る指定を除く。）を取り消され、その取消しの日から起算して五年を経過しない者（当該指定を取り消された者が法人である場合においては、当該取消しの処分に係る行政手続法第十五条の規定による通知があった日前六十日以内に当該法人の役員（業務を執行する社員、取締役、執行役又はこれらに準ずる者をいい、相談役、顧問その他いかなる名称を有する者であるかを問わず、法人に対し業務を執行する社員、取締役、執行役又はこれらに準ずる者と同等以上の支配力を有するものと認められる者を含む。第五節及び第二百三条第二項において同じ。）又はその事業所を管理する者その他の政令で定める使用人（以下「役員等」という。）であった者で当該取消しの日から起算して五年を経過しないものを含み、当該指定を取り消された者が法人でない事業所である場合においては、当該通知があった日前六十日以内に当該事業所の管理者であった者で当該取消しの日から起算して五年を経過しないものを含む。）であるとき。</Sentence>
-                  <Sentence Function="proviso" Num="2" WritingMode="vertical">ただし、当該指定の取消しが、指定居宅サービス事業者の指定の取消しのうち当該指定の取消しの処分の理由となった事実及び当該事実の発生を防止するための当該指定居宅サービス事業者による業務管理体制の整備についての取組の状況その他の当該事実に関して当該指定居宅サービス事業者が有していた責任の程度を考慮して、この号本文に規定する指定の取消しに該当しないこととすることが相当であると認められるものとして厚生労働省令で定めるものに該当する場合を除く。</Sentence>
+                  <Column Num="1">
+                    <Sentence Num="1" WritingMode="vertical">申請者（特定施設入居者生活介護に係る指定の申請者を除く。）が、第七十七条第一項又は第百十五条の三十五第六項の規定により指定（特定施設入居者生活介護に係る指定を除く。）を取り消され、その取消しの日から起算して五年を経過しない者（当該指定を取り消された者が法人である場合においては、当該取消しの処分に係る行政手続法第十五条の規定による通知があった日前六十日以内に当該法人の役員（業務を執行する社員、取締役、執行役又はこれらに準ずる者（以下この号において「社員等」という。）をいい、相談役、顧問その他いかなる名称を有する者であるかを問わず、法人等の実質的支配者に係る情報の把握等に関する法律（令和八年法律第</Sentence>
+                  </Column>
+                  <Column Num="2">
+                    <Sentence Num="1" WritingMode="vertical"/>
+                  </Column>
+                  <Column Num="3">
+                    <Sentence Num="1" WritingMode="vertical"/>
+                  </Column>
+                  <Column Num="4">
+                    <Sentence Function="main" Num="1" WritingMode="vertical">号）第八条第一項に規定する実質的支配者情報ファイルに同法第二条第三項に規定する実質的支配者として記録されている者（自然人であるものに限る。）その他社員等と同等以上の支配力を有するものと認められる者を含む。第五節及び第二百三条第二項において同じ。）又はその事業所を管理する者その他の政令で定める使用人（以下「役員等」という。）であった者で当該取消しの日から起算して五年を経過しないものを含み、当該指定を取り消された者が法人でない事業所である場合においては、当該通知があった日前六十日以内に当該事業所の管理者であった者で当該取消しの日から起算して五年を経過しないものを含む。）であるとき。</Sentence>
+                    <Sentence Function="proviso" Num="2" WritingMode="vertical">ただし、当該指定の取消しが、指定居宅サービス事業者の指定の取消しのうち当該指定の取消しの処分の理由となった事実及び当該事実の発生を防止するための当該指定居宅サービス事業者による業務管理体制の整備についての取組の状況その他の当該事実に関して当該指定居宅サービス事業者が有していた責任の程度を考慮して、この号本文に規定する指定の取消しに該当しないこととすることが相当であると認められるものとして厚生労働省令で定めるものに該当する場合を除く。</Sentence>
+                  </Column>
                 </ItemSentence>
               </Item>
               <Item Num="6_2">
@@ -21231,6 +21242,41 @@
           <ParagraphNum/>
           <ParagraphSentence>
             <Sentence Num="1" WritingMode="vertical">この附則に規定するもののほか、この法律の施行に伴い必要な経過措置（罰則に関する経過措置を含む。）は、政令で定める。</Sentence>
+          </ParagraphSentence>
+        </Paragraph>
+      </Article>
+    </SupplProvision>
+    <SupplProvision AmendLawNum="令和八年一二月一八日法律第九八号" Extract="true">
+      <SupplProvisionLabel>附　則</SupplProvisionLabel>
+      <Article Num="1">
+        <ArticleCaption>（施行期日）</ArticleCaption>
+        <ArticleTitle>第一条</ArticleTitle>
+        <Paragraph Num="1">
+          <ParagraphNum/>
+          <ParagraphSentence>
+            <Sentence Function="main" Num="1" WritingMode="vertical">この法律は、法人等の実質的支配者に係る情報の把握等に関する法律（令和八年法律第　　　号）の施行の日から施行する。</Sentence>
+            <Sentence Function="proviso" Num="2" WritingMode="vertical">ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。</Sentence>
+          </ParagraphSentence>
+          <Item Num="1">
+            <ItemTitle>一</ItemTitle>
+            <ItemSentence>
+              <Column Num="1">
+                <Sentence Num="1" WritingMode="vertical">附則第三条の規定</Sentence>
+              </Column>
+              <Column Num="2">
+                <Sentence Num="1" WritingMode="vertical">公布の日</Sentence>
+              </Column>
+            </ItemSentence>
+          </Item>
+        </Paragraph>
+      </Article>
+      <Article Num="3">
+        <ArticleCaption>（政令への委任）</ArticleCaption>
+        <ArticleTitle>第三条</ArticleTitle>
+        <Paragraph Num="1">
+          <ParagraphNum/>
+          <ParagraphSentence>
+            <Sentence Num="1" WritingMode="vertical">前条に定めるもののほか、この法律の施行に関し必要な経過措置は、政令で定める。</Sentence>
           </ParagraphSentence>
         </Paragraph>
       </Article>
