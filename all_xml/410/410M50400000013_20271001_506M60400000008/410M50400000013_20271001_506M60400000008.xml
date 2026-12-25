@@ -683,7 +683,7 @@
                 <Sentence Num="1" WritingMode="vertical">準中型免許に係る応用走行（現に普通免許又は普通第二種免許を受けている者に対する教習を除く。）</Sentence>
               </Column>
               <Column Num="2">
-                <Sentence Num="1" WritingMode="vertical">別表第一第三号から第六号まで及び第十号に掲げる事項に係る教習を五時限、六時限又は七時限、同表第七号に掲げる事項に係る教習を二時限、同表第八号及び第九号に掲げる事項に係る教習を一時限並びに別表第二第七号及び第八号に掲げる事項に係る教習をそれぞれ一時限行うこと。</Sentence>
+                <Sentence Num="1" WritingMode="vertical">別表第一第三号から第六号まで及び第十号に掲げる事項（同表第五号に掲げる事項にあっては、クラッチの操作に係る教習事項を除く。）に係る教習を五時限、六時限又は七時限、同表第七号に掲げる事項に係る教習を二時限、同表第八号及び第九号に掲げる事項に係る教習を一時限並びに別表第二第七号及び第八号に掲げる事項に係る教習をそれぞれ一時限行うこと。</Sentence>
               </Column>
             </ItemSentence>
           </Item>
@@ -2077,7 +2077,7 @@
         <Paragraph Num="7">
           <ParagraphNum>７</ParagraphNum>
           <ParagraphSentence>
-            <Sentence Num="1" WritingMode="vertical">前項の規定により読み替えて準用する第一項及び第四項に規定するもののほか、準中型免許（ＡＴ準中型免許を除く。）に係る技能教習については、府令第三十三条第五項第一号ワに規定する普通自動車を使用しなければ教習効果をあげることができない教習の教習時間は、基本操作及び基本走行にあっては十二時限（現に大型特殊免許若しくは大型特殊第二種免許（カタピラを有する大型特殊自動車のみに係る大型特殊免許又は大型特殊第二種免許を除く。以下この項において同じ。）又は大型二輪免許若しくは普通二輪免許を受けている者に対する教習にあっては、それぞれ七時限又は十時限）以上、応用走行にあっては十二時限（現に大型特殊免許又は大型特殊第二種免許を受けている者に対する教習にあっては、七時限）以上行うものとする。</Sentence>
+            <Sentence Num="1" WritingMode="vertical">前項の規定により読み替えて準用する第一項及び第四項に規定するもののほか、準中型免許（ＡＴ準中型免許を除く。）に係る技能教習については、府令第三十三条第五項第一号ワに規定する普通自動車を使用しなければ教習効果をあげることができない教習の教習時間は、基本操作及び基本走行にあっては九時限（現に大型特殊免許若しくは大型特殊第二種免許（カタピラを有する大型特殊自動車のみに係る大型特殊免許又は大型特殊第二種免許を除く。以下この項において同じ。）又は大型二輪免許若しくは普通二輪免許を受けている者に対する教習にあっては、それぞれ四時限又は七時限）以上、応用走行にあっては十二時限（現に大型特殊免許又は大型特殊第二種免許を受けている者に対する教習にあっては、七時限）以上行うものとする。</Sentence>
           </ParagraphSentence>
         </Paragraph>
         <Paragraph Num="8">
@@ -3396,7 +3396,16 @@
         </ParagraphSentence>
       </Paragraph>
     </SupplProvision>
-    <AppdxTable Num="1">
+    <SupplProvision AmendLawNum="令和八年一二月一一日国家公安委員会規則第二二号">
+      <SupplProvisionLabel>附　則</SupplProvisionLabel>
+      <Paragraph Num="1">
+        <ParagraphNum/>
+        <ParagraphSentence>
+          <Sentence Num="1" WritingMode="vertical">この規則は、公布の日から施行する。</Sentence>
+        </ParagraphSentence>
+      </Paragraph>
+    </SupplProvision>
+    <AppdxTable>
       <AppdxTableTitle WritingMode="vertical">別表第一</AppdxTableTitle>
       <RelatedArticleNum>（第一条―第四条関係）</RelatedArticleNum>
       <Item Num="1">
@@ -3460,7 +3469,7 @@
         </ItemSentence>
       </Item>
     </AppdxTable>
-    <AppdxTable Num="2">
+    <AppdxTable>
       <AppdxTableTitle WritingMode="vertical">別表第二</AppdxTableTitle>
       <RelatedArticleNum>（第一条―第四条関係）</RelatedArticleNum>
       <Item Num="1">
@@ -3518,7 +3527,7 @@
         </ItemSentence>
       </Item>
     </AppdxTable>
-    <AppdxTable Num="3">
+    <AppdxTable>
       <AppdxTableTitle WritingMode="vertical">別表第三</AppdxTableTitle>
       <RelatedArticleNum>（第一条、第二条、第四条関係）</RelatedArticleNum>
       <Item Num="1">
@@ -3564,7 +3573,7 @@
         </ItemSentence>
       </Item>
     </AppdxTable>
-    <AppdxTable Num="4">
+    <AppdxTable>
       <AppdxTableTitle WritingMode="vertical">別表第四</AppdxTableTitle>
       <RelatedArticleNum>（第一条―第四条関係）</RelatedArticleNum>
       <Item Num="1">
@@ -3622,7 +3631,7 @@
         </ItemSentence>
       </Item>
     </AppdxTable>
-    <AppdxTable Num="5">
+    <AppdxTable>
       <AppdxTableTitle WritingMode="vertical">別表第五</AppdxTableTitle>
       <RelatedArticleNum>（第一条、第二条関係）</RelatedArticleNum>
       <Item Num="1">
@@ -3650,7 +3659,7 @@
         </ItemSentence>
       </Item>
     </AppdxTable>
-    <AppdxTable Num="6">
+    <AppdxTable>
       <AppdxTableTitle WritingMode="vertical">別表第六</AppdxTableTitle>
       <RelatedArticleNum>（第一条、第二条関係）</RelatedArticleNum>
       <Item Num="1">
